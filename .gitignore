@@ -1,0 +1,14 @@
+# Secrets
+.env
+
+# Virtual environments & Python cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local vector DB & runtime data
+qdrant_data/
+data/uploads/
+data/*.pdf
+evals/results/

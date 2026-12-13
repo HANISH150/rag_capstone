@@ -1,0 +1,15 @@
+
+Requirements
+ · TXT
+# Core dependencies (versions unpinned: replace with exact versions from `pip freeze` for reproducible installs)
+fastapi
+uvicorn
+python-multipart      # needed by FastAPI for file uploads (/ingest)
+pydantic
+pydantic-settings
+pypdf
+sentence-transformers
+qdrant-client
+rank-bm25
+flashrank
+google-genai

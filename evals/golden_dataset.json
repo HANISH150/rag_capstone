@@ -1,0 +1,464 @@
+[
+  {
+    "id": "q001",
+    "question": "What is AGI?",
+    "expected_answer": "Artificial General Intelligence (AGI) means replicating human intelligence capabilities, such as learning new skills by observation, reasoning abstractly, communicating, handling complex situations in real time, planning, and creating art, music and inventions.",
+    "question_type": "easy",
+    "source_file": "Oracle Cloud Infrastructure AI Foundations.pdf",
+    "source_pages": [
+      1
+    ],
+    "evidence": [
+      "If we can replicate any of the above Human Intelligence capabilities then that is known as Artificial General Intelligence.",
+      "Learns new skills through observation",
+      "Thinks abstractly and reasons",
+      "Communicates using a lang and non verbal cues",
+      "Creates art, music and inventions"
+    ]
+  },
+  {
+    "id": "q002",
+    "question": "why do we need AI?",
+    "expected_answer": "AI is needed to automate repetitive work, speed up processes, and reduce human errors.",
+    "question_type": "easy",
+    "source_file": "Oracle Cloud Infrastructure AI Foundations.pdf",
+    "source_pages": [
+      1
+    ],
+    "evidence": [
+      "We need to automate the repetitive work so that there is less manual intervention and to speed up the process and also reduce the human errors."
+    ]
+  },
+  {
+    "id": "q005",
+    "question": "What is ML?",
+    "expected_answer": "Machine Learning (ML) is a subset of AI that builds algorithms that let machines learn from past data to make decisions, predict outcomes on new data, or identify trends.",
+    "question_type": "easy",
+    "source_file": "Oracle Cloud Infrastructure AI Foundations.pdf",
+    "source_pages": [
+      4
+    ],
+    "evidence": [
+      "ML - is a subset of AI that focuses on making algorithms that enable machines to learn from and make predications or decisions based on past data, and predict outcome on new data or identify trends from past data"
+    ]
+  },
+  {
+    "id": "q007",
+    "question": "What is Gen AI?",
+    "expected_answer": "Generative AI creates new content such as text, audio, images and video by learning patterns from existing data. It does not copy its training data; it generates new output based on the patterns it learned.",
+    "question_type": "easy",
+    "source_file": "Oracle Cloud Infrastructure AI Foundations.pdf",
+    "source_pages": [
+      6,
+      21
+    ],
+    "evidence": [
+      "GEN AI - a subset of machine learning, creates diverse content like text, audio, images, and more.",
+      "A type of AI that can create new content",
+      "it does not copy anything from the pictures it has seen before",
+      "it creates a new image based on the patterns it has learned"
+    ]
+  },
+  {
+    "id": "q008",
+    "question": "What is clustering and mention some of its use cases?",
+    "expected_answer": "Clustering groups similar data items so items inside a cluster are more similar to each other than to items outside it; items that fit no cluster are outliers. Use cases: market segmentation (target advertisements), outlier analysis (fraud / anomaly detection) and recommendation systems (personalized movie recommendations).",
+    "question_type": "hard",
+    "source_file": "Oracle Cloud Infrastructure AI Foundations.pdf",
+    "source_pages": [
+      10
+    ],
+    "evidence": [
+      "Clustering is the grouping of similar data items.",
+      "Data Items are more similar within a cluster than the items outside it.",
+      "these data items are deemed as outlier points",
+      "Market Segmentation",
+      "Outlier Analysis",
+      "Recommendation Systems"
+    ]
+  },
+  {
+    "id": "q009",
+    "question": "Define Reinforcement learning?",
+    "expected_answer": "Reinforcement learning is a type of ML where an agent learns from its interactions with an environment by receiving rewards or penalties, without any labeled dataset, and over time learns actions that earn more rewards.",
+    "question_type": "easy",
+    "source_file": "Oracle Cloud Infrastructure AI Foundations.pdf",
+    "source_pages": [
+      12
+    ],
+    "evidence": [
+      "Reinforcement learning is like teaching a dog new tricks. You reward it when it does something right.",
+      "A type of ML that enables an agent to learn from its interactions with the environment.",
+      "Receives feedback in the form of rewards or penalties, without any labeled dataset."
+    ]
+  },
+  {
+    "id": "q010",
+    "question": "Can you explain the anatomy of ANN?",
+    "expected_answer": "An ANN is made of interconnected neurons arranged in layers (input, optional hidden, and output). Connections have weights, each neuron applies an activation function to its weighted sum, and a bias adds flexibility.",
+    "question_type": "hard",
+    "source_file": "Oracle Cloud Infrastructure AI Foundations.pdf",
+    "source_pages": [
+      14,
+      15
+    ],
+    "evidence": [
+      "Consists of Layers, Neurons, Weights, Activation Function, Bias",
+      "Hidden layers are optional.",
+      "Weights (W) - Determines the strength of connection between neurons.",
+      "Bias (b) - Additional input to a neuron that allows certain degree of flexibility."
+    ]
+  },
+  {
+    "id": "q011",
+    "question": "What is the process of training mechanism that is used to train the ANNs?",
+    "expected_answer": "ANNs are trained with the backpropagation algorithm. When the network gives a wrong output (e.g. fires digit 6 for an image of 2), the error is used to adjust the weights of the connections between neurons. Repeating this over thousands of images is called model training.",
+    "question_type": "hard",
+    "source_file": "Oracle Cloud Infrastructure AI Foundations.pdf",
+    "source_pages": [
+      16
+    ],
+    "evidence": [
+      "The first thing we use is the backpropagation algorithm.",
+      "So to correct an error, we adjust the weights of the connection between neurons based on a calculation, which we call as backpropagation algorithm.",
+      "This process of adjusting weights through backpropagation is called as model training."
+    ]
+  },
+  {
+    "id": "q012",
+    "question": "How is the vanishing gradient's problem solved and what issue is exactly causing it?",
+    "expected_answer": "During backpropagation over long sequences, repeatedly multiplying fractional derivatives shrinks the error gradient to near zero, so an RNN cannot learn long-range connections. LSTM solves it with a memory cell and input, forget and output gates that selectively remember or forget information.",
+    "question_type": "multi_chunk",
+    "source_file": "Oracle Cloud Infrastructure AI Foundations.pdf",
+    "source_pages": [
+      18,
+      19
+    ],
+    "evidence": [
+      "repeatedly multiplying fractional derivatives causes the error gradient to shrink to near-zero",
+      "which is overcome by using LSTM model",
+      "selectively remember or forget information over time",
+      "three gates-- the input, the forget gate, and the output",
+      "Output Gate: Prevents information overload"
+    ]
+  },
+  {
+    "id": "q013",
+    "question": "How are transformers overcoming the issues faced by other models or architectures?",
+    "expected_answer": "RNNs process words one at a time through a hidden state, so they only capture dependencies between nearby words and lose context on long sequences. Transformers look at all words in a sentence at the same time and use self-attention to weigh how important each word is to the others, so they capture long-range relationships (e.g. 'it' refers to 'Frisbee').",
+    "question_type": "multi_chunk",
+    "source_file": "Oracle Cloud Infrastructure AI Foundations.pdf",
+    "source_pages": [
+      23,
+      24
+    ],
+    "evidence": [
+      "Because of the hidden state RNNs can only capture dependencies between nearby words.",
+      "Transformers can look at all the words in the sentence at the same time, and understand how they relate to each other.",
+      "The self-attention mechanism that allows the model to weigh the importance of different words or tokens in a sequence relative to each other.",
+      "This mechanism enables the model to capture long-range dependencies and contextual relationships within the input data"
+    ]
+  },
+  {
+    "id": "q014",
+    "question": "What is the architecture that is being used in text generation?",
+    "expected_answer": "Decoder models. They take a sequence of tokens and output one next token at a time, and are used for text generation and chat-style models (including Q&A).",
+    "question_type": "easy",
+    "source_file": "Oracle Cloud Infrastructure AI Foundations.pdf",
+    "source_pages": [
+      26
+    ],
+    "evidence": [
+      "Decoder models take a sequence of words and output the next word.",
+      "Primary Uses - Text Generation, chat-style models",
+      "A decoder produces only a single token at a time."
+    ]
+  },
+  {
+    "id": "q015",
+    "question": "In general we give text as input, but what is happening internally in the LLMs, and how are they able to understand the text we are sending?",
+    "expected_answer": "LLMs first split the text into tokens (whole words, parts of words, or punctuation), then work with embeddings: numerical representations of text that make it easy for computers to understand the relationship between pieces of text.",
+    "question_type": "multi_chunk",
+    "source_file": "Oracle Cloud Infrastructure AI Foundations.pdf",
+    "source_pages": [
+      24,
+      25
+    ],
+    "evidence": [
+      "Large language models understand tokens rather than words.",
+      "A token can be a word. It could be an entire word. It could be part of a word or it could even be a punctuation symbol.",
+      "A word such as friendship is made up of two tokens, friend and ship.",
+      "Embeddings are numerical representation of a piece of text.",
+      "Embeddings make it easy for computers to understand the relationship between pieces of text."
+    ]
+  },
+  {
+    "id": "q016",
+    "question": "I want the response to be in a particular style or format from the LLM. How do I achieve it?",
+    "expected_answer": "Use prompt engineering: iteratively refine the prompt to elicit a particular style of response. You can give instructions plus k examples (few-shot / in-context learning), or use chain-of-thought prompting such as adding \"Let's think step by step\".",
+    "question_type": "hard",
+    "source_file": "Oracle Cloud Infrastructure AI Foundations.pdf",
+    "source_pages": [
+      27,
+      28
+    ],
+    "evidence": [
+      "Prompt Engineering - The process of iteratively refining a prompt for the purpose of eliciting a particular style of response.",
+      "In-context learning - prompting and LLM with instructions and or demonstrations of the task it is meant to complete.",
+      "K-shot prompting or few-shot prompting- explicitly providing k examples of the intended task in the prompt.",
+      "Let's think step by step."
+    ]
+  },
+  {
+    "id": "q017",
+    "question": "Explain about RAGs?",
+    "expected_answer": "RAG first retrieves relevant information (documents are embedded and stored in a vector database; the user's query is embedded and matched by similarity), then passes it with the query to the LLM to generate a grounded answer. It needs no fine-tuning and gives the LLM access to private knowledge.",
+    "question_type": "multi_chunk",
+    "source_file": "Oracle Cloud Infrastructure AI Foundations.pdf",
+    "source_pages": [
+      25,
+      26,
+      28
+    ],
+    "evidence": [
+      "Document Indexing: Convert (encode) each document in your knowledge base into vectors (embeddings) and store them in a vector database.",
+      "Query Encoding & Similarity Search: When a user submits a question, encode the query into a vector and perform a similarity search",
+      "Augmented Generation: Pass the retrieved document content alongside the user's original query to the LLM",
+      "good retrieval quality is essential to make this work",
+      "RAG does not require fine-tuning and that is the best part about it.",
+      "Using RAG, you can give LLM access to private knowledge that it otherwise would not have had."
+    ]
+  },
+  {
+    "id": "q018",
+    "question": "regression vs classification when to use?",
+    "expected_answer": "Use regression when the output is continuous (e.g. predicting a house price) and classification when the output is categorical (e.g. spam or not spam).",
+    "question_type": "hard",
+    "source_file": "Oracle Cloud Infrastructure AI Foundations.pdf",
+    "source_pages": [
+      8
+    ],
+    "evidence": [
+      "Output is continuous we use Regression",
+      "Output is categorical we use Classification"
+    ]
+  },
+  {
+    "id": "q019",
+    "question": "What does the sigmoid function do in logistic regression?",
+    "expected_answer": "It is an S-shaped curve that squashes any real number into a range between 0 and 1, so the output can be read as a probability. The output is compared with a threshold such as 0.5 (above = pass, below = fail in the example).",
+    "question_type": "easy",
+    "source_file": "Oracle Cloud Infrastructure AI Foundations.pdf",
+    "source_pages": [
+      9,
+      10
+    ],
+    "evidence": [
+      "The sigmoid function takes any real valued number and squashes it into a range between 0 and 1.",
+      "This property is essential for interpreting the output as a probability.",
+      "Output from the sigmoid function is to be compared with a threshold value of, say, 0.5.",
+      "If output is more than 0.5, it would be classified as a pass."
+    ]
+  },
+  {
+    "id": "q020",
+    "question": "What are the core terms in reinforcement learning?",
+    "expected_answer": "Agent (the learner / decision-maker), Environment (the world it operates in), State (a snapshot of the environment), Action (the possible moves it can take) and Policy (the strategy that maps a state to an action).",
+    "question_type": "multi_chunk",
+    "source_file": "Oracle Cloud Infrastructure AI Foundations.pdf",
+    "source_pages": [
+      12,
+      13
+    ],
+    "evidence": [
+      "Agent, Environment, State, Action, Policy",
+      "The learner or decision-maker that interacts with an external environment",
+      "A snapshot or formal representation of the environment's configuration",
+      "The set of all possible moves, controls, or decisions an agent can execute",
+      "the agent uses to choose an action based on its current state"
+    ]
+  },
+  {
+    "id": "q021",
+    "question": "We have encoder-decoder architecture right, then don't we have decoder-encoder architecture?",
+    "expected_answer": "The documents describe an encoder-decoder architecture but do not mention a decoder-encoder architecture.",
+    "question_type": "unanswerable",
+    "source_file": null,
+    "source_pages": [],
+    "evidence": []
+  },
+  {
+    "id": "q022",
+    "question": "What is the monthly price of OCI Generative AI Dedicated AI Clusters?",
+    "expected_answer": "I do not have enough information to answer.",
+    "question_type": "unanswerable",
+    "source_file": null,
+    "source_pages": [],
+    "evidence": []
+  },
+  {
+    "id": "q023",
+    "question": "How many parameters does Cohere Command R+ have?",
+    "expected_answer": "I do not have enough information to answer.",
+    "question_type": "unanswerable",
+    "source_file": null,
+    "source_pages": [],
+    "evidence": []
+  },
+  {
+    "id": "q024",
+    "question": "What is gradient descent and how does it update the weights?",
+    "expected_answer": "I do not have enough information to answer.",
+    "question_type": "unanswerable",
+    "source_file": null,
+    "source_pages": [],
+    "evidence": []
+  },
+  {
+    "id": "q025",
+    "question": "How are transformers better over LSTM?",
+    "expected_answer": "The document says LSTMs process data sequentially (using gates to retain context), while Transformers process data in parallel and use self-attention to relate all words in a sentence at once, which helps them capture long-range context.",
+    "question_type": "inference",
+    "source_file": "Oracle Cloud Infrastructure AI Foundations.pdf",
+    "source_pages": [
+      2,
+      18,
+      23,
+      24
+    ],
+    "evidence": [
+      "Long Short-Term Memory - Processes data sequentially and can retain the context better through use of gates.",
+      "Transformers - Processes data in parallel.",
+      "Long Short-Term Memory, abbreviated as LSTM, works by using a specialized memory cell",
+      "Transformers can look at all the words in the sentence at the same time",
+      "The self-attention mechanism that allows the model to weigh the importance of different words or tokens"
+    ]
+  },
+  {
+    "id": "q026",
+    "question": "How many languages can OCI Language detect?",
+    "expected_answer": "75 languages (from Afrikaans to Welsh).",
+    "question_type": "easy",
+    "source_file": "Oracle Cloud Infrastructure AI Foundations.pdf",
+    "source_pages": [
+      38
+    ],
+    "evidence": [
+      "Supports 75 languages"
+    ]
+  },
+  {
+    "id": "q027",
+    "question": "How many entity types does OCI Language's named entity recognition detect?",
+    "expected_answer": "14 entity types, such as names, places, dates, emails, currencies, organizations, and phone numbers.",
+    "question_type": "easy",
+    "source_file": "Oracle Cloud Infrastructure AI Foundations.pdf",
+    "source_pages": [
+      38
+    ],
+    "evidence": [
+      "Detects and tags key information across 14 entity types."
+    ]
+  },
+  {
+    "id": "q028",
+    "question": "What is the context window of Cohere Command R+ in OCI Generative AI?",
+    "expected_answer": "Up to 128,000 tokens.",
+    "question_type": "easy",
+    "source_file": "Oracle Cloud Infrastructure AI Foundations.pdf",
+    "source_pages": [
+      35
+    ],
+    "evidence": [
+      "Supports a context window up to 128,000 tokens."
+    ]
+  },
+  {
+    "id": "q029",
+    "question": "Why is T-Few fine-tuning cheaper than normal fine-tuning?",
+    "expected_answer": "T-Few inserts small additive layers and updates only a fraction of the model's weights, which cuts training time, memory use and cloud costs compared with full (vanilla) fine-tuning.",
+    "question_type": "hard",
+    "source_file": "Oracle Cloud Infrastructure AI Foundations.pdf",
+    "source_pages": [
+      35
+    ],
+    "evidence": [
+      "selectively updates only a fraction of total weights",
+      "Drastically cuts training time, memory consumption, and cloud costs"
+    ]
+  },
+  {
+    "id": "q030",
+    "question": "How can I see the SQL that Select AI generates for my natural-language question?",
+    "expected_answer": "Use SELECT AI SHOWSQL followed by the question, e.g. SELECT AI SHOWSQL Find the top 10 streamed movies;",
+    "question_type": "hard",
+    "source_file": "Oracle Cloud Infrastructure AI Foundations.pdf",
+    "source_pages": [
+      37
+    ],
+    "evidence": [
+      "View the Generated SQL Query",
+      "SELECT AI SHOWSQL Find the top 10 streamed movies;"
+    ]
+  },
+  {
+    "id": "q031",
+    "question": "My vector data is too big to fit in memory. Which Oracle 23ai vector index suits that?",
+    "expected_answer": "The IVF index (NEIGHBOR PARTITIONS): a storage-based partitioned index for datasets that exceed available memory, rather than the in-memory HNSW graph index.",
+    "question_type": "inference",
+    "source_file": "Oracle Cloud Infrastructure AI Foundations.pdf",
+    "source_pages": [
+      36
+    ],
+    "evidence": [
+      "Storage-based partitioned index for datasets that exceed available memory.",
+      "High-performance in-memory graph index."
+    ]
+  },
+  {
+    "id": "q032",
+    "question": "I have French documents but my users type their questions in Chinese. Which OCI embedding model should I use?",
+    "expected_answer": "Cohere Embed Multilingual, which supports 100+ languages, including cross-language search such as a Chinese query over French documents.",
+    "question_type": "inference",
+    "source_file": "Oracle Cloud Infrastructure AI Foundations.pdf",
+    "source_pages": [
+      35
+    ],
+    "evidence": [
+      "Cohere Embed Multilingual: Supports 100+ languages",
+      "Cross-language search: Query in Chinese"
+    ]
+  },
+  {
+    "id": "q033",
+    "question": "llm hallucination meaning?",
+    "expected_answer": "Hallucination is when a model generates text that is non-factual and not grounded in data it was exposed to. Retrieval-augmented systems hallucinate less than 0-shot LLMs.",
+    "question_type": "easy",
+    "source_file": "Oracle Cloud Infrastructure AI Foundations.pdf",
+    "source_pages": [
+      28
+    ],
+    "evidence": [
+      "Hallucination basically means the model generated text that is non-factual and ungrounded.",
+      "retrieval augmented systems hallucinate less than 0-shot LLMs"
+    ]
+  },
+  {
+    "id": "q034",
+    "question": "How do I make a margherita pizza at home?",
+    "expected_answer": "I do not have enough information to answer.",
+    "question_type": "unanswerable",
+    "source_file": null,
+    "source_pages": [],
+    "evidence": []
+  },
+  {
+    "id": "q035",
+    "question": "Who won the last cricket world cup?",
+    "expected_answer": "I do not have enough information to answer.",
+    "question_type": "unanswerable",
+    "source_file": null,
+    "source_pages": [],
+    "evidence": []
+  }
+]
